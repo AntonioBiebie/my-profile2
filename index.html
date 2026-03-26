@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CampElite — La plateforme des professionnels du sport</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="logo__mark">CE</span>
+        <span class="logo__name">CampElite</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#how">Comment ça marche</a></li>
+        <li><a href="#profiles">Profils</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#pricing">Tarifs</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="#" class="btn btn--ghost">Se connecter</a>
+        <a href="#" class="btn btn--primary">Rejoindre</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__mesh"></div>
+      <div class="hero__lines">
+        <div class="hline hline--1"></div>
+        <div class="hline hline--2"></div>
+        <div class="hline hline--3"></div>
+      </div>
+    </div>
+    <div class="hero__container">
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <span class="dot"></span>
+          Plateforme professionnelle · Sport international
+        </div>
+        <h1 class="hero__title">
+          Le réseau d'élite<br/>
+          <em>des camps sportifs</em><br/>
+          internationaux
+        </h1>
+        <p class="hero__subtitle">
+          CampElite connecte les meilleurs moniteurs certifiés avec les clubs et organisateurs de camps à travers le monde. 
+          Trouvez votre prochain poste, recrutez les talents qui font la différence.
+        </p>
+        <div class="hero__cta">
+          <a href="#" class="btn btn--primary btn--large">Je suis moniteur</a>
+          <a href="#" class="btn btn--outline btn--large">Je recrute</a>
+        </div>
+        <div class="hero__trust">
+          <div class="trust__item">
+            <strong>2 400+</strong>
+            <span>moniteurs vérifiés</span>
+          </div>
+          <div class="trust__sep"></div>
+          <div class="trust__item">
+            <strong>380</strong>
+            <span>clubs partenaires</span>
+          </div>
+          <div class="trust__sep"></div>
+          <div class="trust__item">
+            <strong>47</strong>
+            <span>pays couverts</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="card-stack">
+          <div class="profile-card profile-card--back">
+            <div class="pc__header">
+              <div class="pc__avatar">SK</div>
+              <div class="pc__meta">
+                <strong>Sofia K.</strong>
+                <span>Tennis Coach · 🇦🇺 Sydney</span>
+              </div>
+              <div class="pc__badge pc__badge--available">Disponible</div>
+            </div>
+            <div class="pc__tags">
+              <span>ITF Certified</span>
+              <span>Youth</span>
+              <span>English</span>
+            </div>
+          </div>
+          <div class="profile-card profile-card--main">
+            <div class="pc__header">
+              <div class="pc__avatar pc__avatar--gold">MR</div>
+              <div class="pc__meta">
+                <strong>Marcos R.</strong>
+                <span>Football Coach · 🇧🇷 São Paulo</span>
+              </div>
+              <div class="pc__badge pc__badge--elite">Elite</div>
+            </div>
+            <div class="pc__score">
+              <div class="score__ring">
+                <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3"/>
+                  <circle cx="20" cy="20" r="16" fill="none" stroke="#c9a227" stroke-width="3" stroke-dasharray="88 101" stroke-linecap="round" transform="rotate(-90 20 20)"/>
+                </svg>
+                <span>97</span>
+              </div>
+              <div class="score__info">
+                <span class="score__label">Score CampElite</span>
+                <span class="score__detail">Top 3% des profils</span>
+              </div>
+            </div>
+            <div class="pc__tags">
+              <span>UEFA B</span>
+              <span>Espagnol</span>
+              <span>Français</span>
+              <span>10 ans exp.</span>
+            </div>
+            <div class="pc__camps">
+              <span class="camps__label">Derniers camps</span>
+              <div class="camps__flags">🇺🇸 🇩🇪 🇯🇵 🇬🇧</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Découvrir</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="partners">
+    <div class="partners__inner">
+      <span class="partners__label">Clubs &amp; organisateurs partenaires</span>
+      <div class="partners__logos">
+        <div class="partner-logo">IMG Academy</div>
+        <div class="partner-logo">Nike Camp</div>
+        <div class="partner-logo">EuroCamp</div>
+        <div class="partner-logo">AsiaSport</div>
+        <div class="partner-logo">Camp USA</div>
+        <div class="partner-logo">SportElite</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how" id="how">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Fonctionnement</span>
+        <h2 class="section-title">Simple. Rapide. Efficace.</h2>
+        <p class="section-desc">Une plateforme conçue pour les professionnels du sport qui veulent accéder aux meilleures opportunités internationales — ou trouver les meilleurs talents.</p>
+      </div>
+
+      <div class="tabs">
+        <div class="tabs__nav">
+          <button class="tab-btn tab-btn--active" data-tab="coach">Je suis moniteur</button>
+          <button class="tab-btn" data-tab="club">Je suis un club</button>
+        </div>
+        <div class="tab-panel tab-panel--active" id="tab-coach">
+          <div class="steps">
+            <div class="step">
+              <div class="step__number">01</div>
+              <div class="step__content">
+                <h3>Créez votre profil élite</h3>
+                <p>Renseignez vos certifications, expériences, langues parlées, sports pratiqués. Notre algorithme calcule votre Score CampElite.</p>
+              </div>
+            </div>
+            <div class="step__connector"></div>
+            <div class="step">
+              <div class="step__number">02</div>
+              <div class="step__content">
+                <h3>Accédez aux offres exclusives</h3>
+                <p>Découvrez des postes dans des camps sportifs d'élite dans le monde entier, filtrés selon votre profil et vos préférences.</p>
+              </div>
+            </div>
+            <div class="step__connector"></div>
+            <div class="step">
+              <div class="step__number">03</div>
+              <div class="step__content">
+                <h3>Candidatez en un clic</h3>
+                <p>Votre profil fait office de CV. Échangez directement avec les clubs, négociez les conditions, signez le contrat — tout sur la plateforme.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-club">
+          <div class="steps">
+            <div class="step">
+              <div class="step__number">01</div>
+              <div class="step__content">
+                <h3>Publiez votre camp</h3>
+                <p>Décrivez vos besoins : sport, niveau, dates, destination, langues requises. En moins de 10 minutes, votre offre est en ligne.</p>
+              </div>
+            </div>
+            <div class="step__connector"></div>
+            <div class="step">
+              <div class="step__number">02</div>
+              <div class="step__content">
+                <h3>Recevez des candidatures filtrées</h3>
+                <p>Notre IA sélectionne les profils les plus adaptés. Finis les CV non pertinents — uniquement des moniteurs vérifiés et qualifiés.</p>
+              </div>
+            </div>
+            <div class="step__connector"></div>
+            <div class="step">
+              <div class="step__number">03</div>
+              <div class="step__content">
+                <h3>Recrutez en toute confiance</h3>
+                <p>Consultez les avis, les références et le Score CampElite. Signez votre contrat en ligne avec protection juridique intégrée.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILES -->
+  <section class="section profiles" id="profiles">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Communauté</span>
+        <h2 class="section-title">Des profils d'exception</h2>
+        <p class="section-desc">Moniteurs certifiés, expérimentés, polyglottes — prêts à encadrer vos camps aux quatre coins du monde.</p>
+      </div>
+      <div class="profiles__grid">
+        <div class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__avatar" style="--av-color:#1a3a5c">JL</div>
+            <div class="pcard__elite-badge">⭐ Elite</div>
+          </div>
+          <h3 class="pcard__name">Julien Lacroix</h3>
+          <p class="pcard__title">Coach Basketball · 🇫🇷 Paris</p>
+          <div class="pcard__score-mini">Score <strong>94</strong>/100</div>
+          <div class="pcard__tags"><span>FIBA Cert.</span><span>Français</span><span>Anglais</span><span>12 ans</span></div>
+          <div class="pcard__camps-row"><span>🏕️ 8 camps réalisés</span><span>🌍 6 pays</span></div>
+          <a href="#" class="btn btn--card">Voir le profil</a>
+        </div>
+        <div class="pcard pcard--featured">
+          <div class="pcard__top">
+            <div class="pcard__avatar" style="--av-color:#6b4a0a">AL</div>
+            <div class="pcard__elite-badge pcard__elite-badge--gold">🏆 Top Profil</div>
+          </div>
+          <h3 class="pcard__name">Amara Ly</h3>
+          <p class="pcard__title">Coach Athlétisme · 🇸🇳 Dakar</p>
+          <div class="pcard__score-mini">Score <strong>99</strong>/100</div>
+          <div class="pcard__tags"><span>IAAF Lvl 3</span><span>Français</span><span>Anglais</span><span>Wolof</span></div>
+          <div class="pcard__camps-row"><span>🏕️ 21 camps réalisés</span><span>🌍 14 pays</span></div>
+          <a href="#" class="btn btn--card-dark">Voir le profil</a>
+        </div>
+        <div class="pcard">
+          <div class="pcard__top">
+            <div class="pcard__avatar" style="--av-color:#1c3a2a">YT</div>
+            <div class="pcard__elite-badge">⭐ Elite</div>
+          </div>
+          <h3 class="pcard__name">Yuki Tanaka</h3>
+          <p class="pcard__title">Coach Natation · 🇯🇵 Tokyo</p>
+          <div class="pcard__score-mini">Score <strong>91</strong>/100</div>
+          <div class="pcard__tags"><span>FINA Cert.</span><span>Japonais</span><span>Anglais</span><span>8 ans</span></div>
+          <div class="pcard__camps-row"><span>🏕️ 12 camps réalisés</span><span>🌍 9 pays</span></div>
+          <a href="#" class="btn btn--card">Voir le profil</a>
+        </div>
+      </div>
+      <div class="profiles__cta">
+        <a href="#" class="btn btn--primary">Explorer tous les profils →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="section destinations" id="destinations">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="section-eyebrow section-eyebrow--light">Destinations</span>
+        <h2 class="section-title section-title--light">Le monde comme terrain de jeu</h2>
+        <p class="section-desc section-desc--light">Des camps actifs dans 47 pays, de l'Europe aux Amériques, en passant par l'Asie-Pacifique et l'Afrique.</p>
+      </div>
+      <div class="dest__grid">
+        <div class="dest-card dest-card--large">
+          <div class="dest-card__bg dest-bg--us"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__info">
+            <div class="dest-card__icon">🇺🇸</div>
+            <h3>États-Unis</h3>
+            <span>142 offres actives</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card__bg dest-bg--uk"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__info">
+            <div class="dest-card__icon">🇬🇧</div>
+            <h3>Royaume-Uni</h3>
+            <span>87 offres</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card__bg dest-bg--jp"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__info">
+            <div class="dest-card__icon">🇯🇵</div>
+            <h3>Japon</h3>
+            <span>63 offres</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card__bg dest-bg--au"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__info">
+            <div class="dest-card__icon">🇦🇺</div>
+            <h3>Australie</h3>
+            <span>54 offres</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card__bg dest-bg--de"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__info">
+            <div class="dest-card__icon">🇩🇪</div>
+            <h3>Allemagne</h3>
+            <span>48 offres</span>
+          </div>
+        </div>
+        <div class="dest-card dest-card--more">
+          <div class="dest-card__more-content">
+            <span class="dest-more__num">+42</span>
+            <span class="dest-more__label">autres pays</span>
+            <a href="#" class="btn btn--ghost-sm">Voir tout</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Tarifs</span>
+        <h2 class="section-title">Investissez dans votre carrière</h2>
+        <p class="section-desc">Des plans adaptés aux moniteurs indépendants comme aux grandes organisations sportives.</p>
+      </div>
+      <div class="pricing__grid">
+        <div class="plan">
+          <div class="plan__header">
+            <span class="plan__name">Starter</span>
+            <div class="plan__price"><span class="price__amount">0€</span><span class="price__period">/mois</span></div>
+            <p class="plan__tagline">Pour découvrir la plateforme</p>
+          </div>
+          <ul class="plan__features">
+            <li>✓ Profil public basique</li>
+            <li>✓ 3 candidatures / mois</li>
+            <li>✓ Accès aux offres publiques</li>
+            <li class="dim">✗ Score CampElite</li>
+            <li class="dim">✗ Messagerie directe</li>
+            <li class="dim">✗ Offres exclusives</li>
+          </ul>
+          <a href="#" class="btn btn--outline btn--full">Commencer gratuitement</a>
+        </div>
+        <div class="plan plan--elite">
+          <div class="plan__crown">Recommandé</div>
+          <div class="plan__header">
+            <span class="plan__name">Elite</span>
+            <div class="plan__price"><span class="price__amount">29€</span><span class="price__period">/mois</span></div>
+            <p class="plan__tagline">Pour les moniteurs sérieux</p>
+          </div>
+          <ul class="plan__features">
+            <li>✓ Profil élite mis en avant</li>
+            <li>✓ Candidatures illimitées</li>
+            <li>✓ Score CampElite calculé</li>
+            <li>✓ Messagerie directe</li>
+            <li>✓ Offres exclusives premium</li>
+            <li>✓ Badge vérifié + certifications</li>
+          </ul>
+          <a href="#" class="btn btn--primary btn--full">Devenir Elite</a>
+        </div>
+        <div class="plan plan--club">
+          <div class="plan__header">
+            <span class="plan__name">Club Pro</span>
+            <div class="plan__price"><span class="price__amount">149€</span><span class="price__period">/mois</span></div>
+            <p class="plan__tagline">Pour les clubs et organisateurs</p>
+          </div>
+          <ul class="plan__features">
+            <li>✓ Offres illimitées publiées</li>
+            <li>✓ Accès base de données complète</li>
+            <li>✓ Filtres avancés &amp; IA matching</li>
+            <li>✓ Gestion contrats en ligne</li>
+            <li>✓ Dashboard analytique</li>
+            <li>✓ Support dédié 7j/7</li>
+          </ul>
+          <a href="#" class="btn btn--outline btn--full">Essai 14 jours</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Témoignages</span>
+        <h2 class="section-title">Ils nous font confiance</h2>
+      </div>
+      <div class="testi__grid">
+        <div class="testi-card">
+          <div class="testi__quote">"En 3 semaines sur CampElite, j'ai décroché un poste dans un camp tennis à Sydney. La qualité des offres est incomparable avec ce que j'avais vu ailleurs."</div>
+          <div class="testi__author">
+            <div class="testi__avatar">PD</div>
+            <div><strong>Pierre D.</strong><span>Coach Tennis · 🇫🇷 Lyon</span></div>
+          </div>
+        </div>
+        <div class="testi-card testi-card--dark">
+          <div class="testi__quote">"On a trouvé 4 moniteurs qualifiés pour notre camp estival en Californie en moins de 2 semaines. Le système de Score nous a énormément aidés."</div>
+          <div class="testi__author">
+            <div class="testi__avatar">SM</div>
+            <div><strong>Sarah M.</strong><span>Directrice · Camp Pacific Stars</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi__quote">"La plateforme donne une visibilité internationale à des profils qu'on n'aurait jamais trouvés via les canaux traditionnels. Un vrai game changer."</div>
+          <div class="testi__author">
+            <div class="testi__avatar">KW</div>
+            <div><strong>Klaus W.</strong><span>Directeur Sportif · EuroCamp Berlin</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="cta-final__bg"></div>
+    <div class="container">
+      <div class="cta-final__content">
+        <h2 class="cta-final__title">Prêt à rejoindre l'élite<br/><em>du sport international ?</em></h2>
+        <p class="cta-final__sub">Que vous cherchiez votre prochain camp ou le moniteur idéal — commencez aujourd'hui.</p>
+        <div class="cta-final__actions">
+          <a href="#" class="btn btn--primary btn--large">Créer mon profil gratuitement</a>
+          <a href="#" class="btn btn--ghost btn--large">En savoir plus →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="logo__mark">CE</span>
+            <span class="logo__name">CampElite</span>
+          </div>
+          <p class="footer__tagline">Le réseau professionnel des camps sportifs internationaux.</p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4>Moniteurs</h4>
+            <ul>
+              <li><a href="#">Créer un profil</a></li>
+              <li><a href="#">Offres disponibles</a></li>
+              <li><a href="#">Score CampElite</a></li>
+              <li><a href="#">Ressources</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Clubs</h4>
+            <ul>
+              <li><a href="#">Publier un camp</a></li>
+              <li><a href="#">Rechercher des moniteurs</a></li>
+              <li><a href="#">Tarifs</a></li>
+              <li><a href="#">Partenariats</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Entreprise</h4>
+            <ul>
+              <li><a href="#">À propos</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Mentions légales</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 CampElite. Tous droits réservés.</span>
+        <div class="footer__social">
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('tab-btn--active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('tab-panel--active'));
+        btn.classList.add('tab-btn--active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('tab-panel--active');
+      });
+    });
+    // Sticky nav
+    window.addEventListener('scroll', () => {
+      document.querySelector('.nav').classList.toggle('nav--scrolled', window.scrollY > 60);
+    });
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.step, .pcard, .dest-card, .plan, .testi-card').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
